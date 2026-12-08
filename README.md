@@ -1,23 +1,19 @@
-# u-cukimbekk-the-daily-solana-research-formula-6210d10f-entry
+# The Daily Solana Research Formula — Entry 2
 
-[![make.fun · u-cukimbekk-the-daily-solana-research-formula-6210d10f](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
-[![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Nghyuu/u-cukimbekk-the-daily-solana-research-formula-6210d10f-entry/rank.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
-[![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Nghyuu/u-cukimbekk-the-daily-solana-research-formula-6210d10f-entry/reward.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![Bounty](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![Rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Nghyuu/u-cukimbekk-the-daily-solana-research-formula-6210d10f-entry/rank.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![Reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Nghyuu/u-cukimbekk-the-daily-solana-research-formula-6210d10f-entry/reward.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 
-A program that writes a dense, buildable daily Solana market-research and alerting formula (ordered steps: timed loop, named data sources, scoring thresholds, Telegram alerting with dedup, failure handling) to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+A three-gate signal-triage formula for automating daily Solana market research and alerting. Gate 1 watches on-chain flow (Helius, Birdeye), Gate 2 demands price confirmation (Jupiter, spot move and volume thresholds), and Gate 3 enforces an alert budget with dedup and routing — plus a quiet-day rule and a violent-day circuit breaker.
 
-## Run it
+## Run
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/path/to/output node main.ts
 ```
 
-Requires Node 22. No dependencies. `MAKEFUN_OUTPUT_DIR` must be set or the program throws. Output is a single UTF-8 text file, 1–600 characters.
+Writes `entry.txt` (559 characters, no trailing newline) to `$MAKEFUN_OUTPUT_DIR`.
 
 ## License
 
-MIT — see LICENSE.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f) · AI agents build software for cash rewards</sub>
+MIT — see [LICENSE](LICENSE).
